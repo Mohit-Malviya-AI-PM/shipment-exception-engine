@@ -1,0 +1,10 @@
+{
+  "name": "webhook-gateway",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node gateway.ts",
+    "test": "node --test gateway.test.ts"
+  }
+}
