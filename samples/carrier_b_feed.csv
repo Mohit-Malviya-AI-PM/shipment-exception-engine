@@ -1,0 +1,6 @@
+tracking_no,status_text,event_local_time,utc_offset_hours,city
+CB-55501,Picked up ,12/08/2026 07:05,-5,Hartford
+CB-55501,In Transit,12/08/2026 09:40,-5,Springfield
+CB-55501,Weather delay - MEM,12/08/2026 11:00,-5,Springfield
+CB-55501,Delivered,12/08/2026 13:30,-5,Boston
+CB-55501,Delivered,13/45/2026 13:30,-5,Boston

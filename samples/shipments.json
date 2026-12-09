@@ -1,0 +1,47 @@
+[
+  {
+    "shipment_id": "SHP-1001",
+    "tracking_numbers": [
+      "1Z999AA10123456784"
+    ],
+    "device_id": "TRK-001",
+    "po_number": "PO-7731",
+    "temp_min_c": 2.0,
+    "temp_max_c": 8.0,
+    "max_excursion_minutes": 30,
+    "clinical": true,
+    "dest_lat": 39.9526,
+    "dest_lon": -75.1652,
+    "description": "Clinical trial kit, 2-8C, inbound to a Philadelphia site"
+  },
+  {
+    "shipment_id": "SHP-1002",
+    "tracking_numbers": [
+      "CB-55501"
+    ],
+    "device_id": "TRK-002",
+    "po_number": "PO-7740",
+    "temp_min_c": 2.0,
+    "temp_max_c": 8.0,
+    "max_excursion_minutes": 60,
+    "clinical": false,
+    "dest_lat": 42.3601,
+    "dest_lon": -71.0589,
+    "description": "Commercial refrigerated order, 2-8C, to a Boston pharmacy"
+  },
+  {
+    "shipment_id": "SHP-1003",
+    "tracking_numbers": [
+      "1Z999AA10123456785"
+    ],
+    "device_id": null,
+    "po_number": "PO-7752",
+    "temp_min_c": 15.0,
+    "temp_max_c": 25.0,
+    "max_excursion_minutes": 120,
+    "clinical": true,
+    "dest_lat": 40.7128,
+    "dest_lon": -74.006,
+    "description": "Clinical supplies, controlled room temperature, to a New York site"
+  }
+]
